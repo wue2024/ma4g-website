@@ -1,4 +1,19 @@
 # ma4g-website
+Page splits
+Eileen:
+⦁	Past contests (make sure videos work in mobile and control white space on sides)
+⦁	Sponsors
+⦁	Challenge Problems / POTW
+⦁	Challenge Problems / POTM
+⦁	Sponsors
+
+Thanishkka:
+⦁	About Us / Our Team
+⦁	About Us / Alumni
+⦁	About Us / Why MA4G?
+⦁	Additional Resources
+⦁	Newsletter
+
 Colors
 * #4B1D6B (deep purple): headers, key elements
 * #6A3FA0 (royal purple): navigation, buttons
