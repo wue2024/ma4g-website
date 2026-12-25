@@ -1,8 +1,8 @@
 # ma4g-website
 Page splits
 Eileen:
-* Past contests (make sure videos work in mobile and control white space on sides)
-* Sponsors
+* Past contests
+* About Us / Sponsors
 * Challenge Problems / POTW
 * Challenge Problems / POTM
 * Sponsors
