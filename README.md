@@ -1,17 +1,24 @@
 # ma4g-website
 Colors
-* #FFFFFF (white)
-* #D9D0F0 (soft lavender)
-* #3E235C (deep plum)
-* #653F81 (royal purple)
-* #825F9E (orchid purple)
-* #E6A2E6 (bright orchid pink)
+* #4B1D6B (deep purple): headers, key elements
+* #6A3FA0 (royal purple): navigation, buttons
+* #BFA7E6 (lavender): backgrounds, sections
+* #E9DDF7 (soft lilac): cards, subtle sections
+* #F7C8E0 (blush pink): highlights, accents
+* #D63384 (magenta pink): CTAs, important links
+* #2B1B45 (midnight purple): footer, contrast text
+* #A3B3E1 (periwinkle): secondary accents
+* #D8ECFF (ice blue): subtle backgrounds
+* #FAFAFC (cream white): main background
 
 Specifications
 * No gradients
 * No rounded boxes
+* No glass cards
+* Must be sized properly for desktop and mobile
 
 Fonts
+
 Gabarito Prompt:
 Typography rules for this project:
 - Headings: Gabarito, weight 700, letter-spacing -0.02em.
