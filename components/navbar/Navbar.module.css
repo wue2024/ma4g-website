@@ -1,3 +1,172 @@
+/* Mobile first. The desktop layout is in the media query at the bottom. */
+
 .navbar {
+  background: var(--color-royal-purple);
+  color: var(--color-cream-white);
+}
+
+.navbar :focus-visible {
+  outline-color: var(--color-blush-pink);
+  outline-offset: -3px;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  padding-block: 1rem;
+  color: inherit;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-stretch: var(--heading-stretch);
+  letter-spacing: var(--heading-spacing);
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.menuButton {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 2px solid currentColor;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.menu,
+.dropdown {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu {
+  display: none;
+  flex-basis: 100%;
+  padding-bottom: 1rem;
+}
+
+.menuOpen {
   display: block;
+}
+
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: none;
+  border-top: 1px solid var(--color-lavender);
+}
+
+.link {
+  flex: 1;
+  padding-block: 0.75rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.link:hover,
+.active > .link {
+  text-decoration: underline;
+  text-decoration-color: var(--color-blush-pink);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.4em;
+}
+
+.toggle {
+  width: 3rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.dropdown {
+  display: none;
+  flex-basis: 100%;
+  margin-bottom: 0.75rem;
+  background: var(--color-cream-white);
+}
+
+.dropdownOpen {
+  display: block;
+}
+
+.dropdownLink {
+  display: block;
+  padding: 0.625rem 1rem;
+  color: var(--color-deep-purple);
+  text-decoration: none;
+}
+
+.dropdownLink:hover,
+.dropdownLink[aria-current="page"] {
+  background: var(--color-soft-lilac);
+}
+
+.dropdown :focus-visible {
+  outline-color: var(--color-magenta-pink);
+}
+
+/* 75rem is also used in isDesktop() in Navbar.tsx. */
+@media (min-width: 75rem) {
+  .bar {
+    flex-wrap: nowrap;
+  }
+
+  .logo {
+    white-space: nowrap;
+  }
+
+  .menuButton {
+    display: none;
+  }
+
+  .menu {
+    display: flex;
+    flex-basis: auto;
+    gap: 1.125rem;
+    padding: 0;
+  }
+
+  .item {
+    position: relative;
+    flex-wrap: nowrap;
+    border: 0;
+  }
+
+  .link {
+    padding-block: 1.25rem;
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  .toggle {
+    width: 1.5rem;
+    font-size: 1.125rem;
+  }
+
+  .dropdown {
+    position: absolute;
+    z-index: 10;
+    top: 100%;
+    left: -1rem;
+    min-width: 100%;
+    margin: 0;
+    border: 1px solid var(--color-royal-purple);
+    white-space: nowrap;
+  }
+
+  /* Keeps the last dropdown from running off the right edge. */
+  .item:last-child .dropdown {
+    right: 0;
+    left: auto;
+  }
 }

@@ -23,7 +23,7 @@ Before pushing, run `npm run build` to catch errors.
 * `app/`: pages. The folder path is the URL, and `page.tsx` is the page.
 * `app/layout.tsx`: wraps every page with the navbar, footer and shared styles
 * `components/`: reusable pieces, one folder each
-* `data/`: content that repeats, such as contest years
+* `data/`: content that repeats, such as contest years and the navbar menu
 * `styles/variables.css`: colors, fonts and page width
 * `styles/base.css`: default styles for every page
 * `public/`: images and fonts. `public/images/logo.png` is used as `/images/logo.png`.
@@ -55,6 +55,8 @@ The comment inside each page lists what it still needs.
 
 **Edit the navbar or footer:** change its files in `components/`. Every page updates.
 
+**Change the navbar links:** edit `data/navigation.ts`. Contest years are added to the menu automatically.
+
 **Style a page:** create `page.module.css` next to its `page.tsx`, add `import styles from "./page.module.css";`, and use `className={styles.example}`. These styles only affect that page.
 
 **Add a component:** copy `components/footer/`, then rename the folder, files and function. Import it on a page and use it like `<TeamCard name="..." />`.
@@ -69,7 +71,6 @@ The comment inside each page lists what it still needs.
 
 ## Still to do
 
-* Navbar (Thanishkka)
 * Content and design for every page
 * Newsletter sign-up form and popup on every page
 * Newsletter backend: subscriber database, sending emails, password-protected posting page, moving over current subscribers
