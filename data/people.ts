@@ -162,6 +162,9 @@ export const people = {
     photo: "sahanya-pallikonda.jpg",
     bio: "Sahanya Pallikonda is a freshman at Kennedy High School in Fremont, CA. She has been doing competition math for around three years and has thrived in a couple math and coding competitions along the way, including USACO and the AMC series. She has qualified for AIME and MP4G three times, as well as USAJMO. Outside of math, she really enjoys coding, science, and physics. In her free time, she loves to sing, play basketball, piano, and saxophone, and play with her guinea pig. She also strongly believes that encouraging girls to pursue STEM is very important and loves to support this cause by taking part in organizations like MA4G.",
   },
+  "Samhitha Kovi": {
+    photo: "samhitha-kovi.jpg",
+  },
   "Snigtha Mohanraj": {
     photo: "snigtha-mohanraj.jpg",
   },

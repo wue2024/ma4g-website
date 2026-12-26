@@ -119,6 +119,7 @@ export const formerTeamLeads: Group[] = [
       { name: "Sophia Jin", role: "Problem Set Co-Lead", photo: "sophia-jin-2025.jpg" },
       { name: "Andrea Chen", role: "Communications Team Lead" },
       { name: "Alice Lee", role: "Marketing Team Lead" },
+      { name: "Samhitha Kovi", role: "Chief Technical Officer" },
     ],
   },
   {
