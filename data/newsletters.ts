@@ -12,7 +12,8 @@ export type Newsletter = {
 export const newsletters: Newsletter[] = [
   { slug: "december-2026", title: "MA4G December 2026 Newsletter", image: "december-2026-1.webp" },
   { slug: "june-2026", title: "MA4G June Newsletter", image: "june-2026-1.webp" },
-  { slug: "april-2026", title: "April 2026 Newsletter" },
+  // Photo of an Enigma machine by Nicoleon, CC0: https://commons.wikimedia.org/wiki/File:Enigma_de_1942.jpg
+  { slug: "april-2026", title: "April 2026 Newsletter", image: "april-2026-cover.webp" },
   { slug: "march-2026", title: "March 2026 Newsletter", image: "march-2026-1.webp" },
   { slug: "february-2026", title: "February 2026 Newsletter", image: "february-2026-1.webp" },
   { slug: "january-2026", title: "January 2026 Newsletter", image: "january-2026-1.webp" },
