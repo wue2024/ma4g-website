@@ -1,4 +1,83 @@
 # ma4g-website
+
+The Math and AI 4 Girls website, built with Next.js, React and TypeScript.
+
+## Run it locally
+
+Install [Node.js](https://nodejs.org/) 20.9 or newer. The first time, and whenever `package.json` changes, run:
+
+```
+npm install
+```
+
+Then start the site and open http://localhost:3000. It updates as you save files.
+
+```
+npm run dev
+```
+
+Before pushing, run `npm run build` to catch errors.
+
+## Where things are
+
+* `app/`: pages. The folder path is the URL, and `page.tsx` is the page.
+* `app/layout.tsx`: wraps every page with the navbar, footer and shared styles
+* `components/`: reusable pieces, one folder each
+* `data/`: content that repeats, such as contest years
+* `styles/variables.css`: colors, fonts and page width
+* `styles/base.css`: default styles for every page
+* `public/`: images and fonts. `public/images/logo.png` is used as `/images/logo.png`.
+
+The comment inside each page lists what it still needs.
+
+| Page | URL | File | Owner |
+| --- | --- | --- | --- |
+| 2026 Contest (home) | `/` | `app/page.tsx` | Not assigned |
+| Past Contests | `/past-contests` | `app/past-contests/page.tsx` | Eileen |
+| Each year, 2021 to 2026 | `/past-contests/2026` | `app/past-contests/[year]/page.tsx` | Eileen |
+| Our Team | `/about/our-team` | `app/about/our-team/page.tsx` | Thanishkka |
+| Alumni | `/about/alumni` | `app/about/alumni/page.tsx` | Thanishkka |
+| Why MA4G? | `/about/why-ma4g` | `app/about/why-ma4g/page.tsx` | Thanishkka |
+| Current Sponsors (logos) | `/about/sponsors` | `app/about/sponsors/page.tsx` | Eileen |
+| Challenge Problems | `/challenge-problems` | `app/challenge-problems/page.tsx` | Eileen |
+| Problem of the Week | `/challenge-problems/problem-of-the-week` | `app/challenge-problems/problem-of-the-week/page.tsx` | Eileen |
+| Problem of the Month | `/challenge-problems/problem-of-the-month` | `app/challenge-problems/problem-of-the-month/page.tsx` | Eileen |
+| Sponsors | `/sponsors` | `app/sponsors/page.tsx` | Eileen |
+| Newsletter | `/newsletter` | `app/newsletter/page.tsx` | Thanishkka |
+| Additional Resources | `/resources` | `app/resources/page.tsx` | Thanishkka |
+| Competition Video Blogs | `/resources/competition-videos` | `app/resources/competition-videos/page.tsx` | Thanishkka |
+| Summer Programs | `/resources/summer-programs` | `app/resources/summer-programs/page.tsx` | Thanishkka |
+| Online Resources | `/resources/online-resources` | `app/resources/online-resources/page.tsx` | Thanishkka |
+| Inspirational Quotes | `/resources/inspirational-quotes` | `app/resources/inspirational-quotes/page.tsx` | Thanishkka |
+| Math Games and Fun | `/resources/math-games` | `app/resources/math-games/page.tsx` | Thanishkka |
+
+## Common changes
+
+**Edit the navbar or footer:** change its files in `components/`. Every page updates.
+
+**Style a page:** create `page.module.css` next to its `page.tsx`, add `import styles from "./page.module.css";`, and use `className={styles.example}`. These styles only affect that page.
+
+**Add a component:** copy `components/footer/`, then rename the folder, files and function. Import it on a page and use it like `<TeamCard name="..." />`.
+
+**Add a page:** copy an existing page folder inside `app/`, then change the title, heading and function name.
+
+**Add a contest year:** add an entry to `data/contests.ts`. All years share one layout.
+
+**Link to another page:** use `<Link href="/about/alumni">` from `next/link`.
+
+**Switch fonts:** both font sets below are in the repo. Gabarito is active; swap the commented block in `styles/variables.css` to use Archivo and Hanken Grotesk.
+
+## Still to do
+
+* Navbar (Thanishkka)
+* Content and design for every page
+* Newsletter sign-up form and popup on every page
+* Newsletter backend: subscriber database, sending emails, password-protected posting page, moving over current subscribers
+* LaTeX support for the challenge problems
+* Hosting and connecting mathandai4girls.org
+
+## Project notes
+
 Page splits
 
 Eileen:

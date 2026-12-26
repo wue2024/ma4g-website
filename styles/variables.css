@@ -1,0 +1,31 @@
+:root {
+  /* Colors */
+  --color-deep-purple: #4B1D6B;     /* headers, key elements */
+  --color-royal-purple: #6A3FA0;    /* navigation, buttons */
+  --color-lavender: #BFA7E6;        /* backgrounds, sections */
+  --color-soft-lilac: #E9DDF7;      /* cards, subtle sections */
+  --color-blush-pink: #F7C8E0;      /* highlights, accents */
+  --color-magenta-pink: #D63384;    /* CTAs, important links */
+  --color-midnight-purple: #2B1B45; /* footer, contrast text */
+  --color-periwinkle: #A3B3E1;      /* secondary accents */
+  --color-ice-blue: #D8ECFF;        /* subtle backgrounds */
+  --color-cream-white: #FAFAFC;     /* main background */
+
+  /* Fonts: option A, Gabarito */
+  --font-heading: "Gabarito";
+  --font-body: "Gabarito";
+  --heading-spacing: -0.02em;
+  --heading-stretch: 100%;
+
+  /* Fonts: option B, Archivo + Hanken Grotesk.
+     To switch, comment out option A and uncomment these.
+  --font-heading: "Archivo";
+  --font-body: "Hanken Grotesk";
+  --heading-spacing: normal;
+  --heading-stretch: 125%;
+  */
+
+  /* Layout */
+  --page-width: 1200px;
+  --page-padding: clamp(1rem, 4vw, 3rem);
+}
