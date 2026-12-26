@@ -60,6 +60,8 @@ The comment inside each page lists what it still needs.
 
 **Update the numbers, graphs and studies on Why MA4G?:** edit `data/research.ts`. Graph pictures go in `public/images/why-ma4g`. Link every number to the source you found it in.
 
+**Update the resource pages:** each page has its own file in `data/resources/`: `calendar.ts`, `summer-programs.ts`, `online-resources.ts`, `quotes.ts`, `videos.ts` and `games.ts`. Copy an entry, change the text and save. Pictures go in `public/images/resources`. Update the calendar and summer program dates every winter.
+
 **Change the navbar links:** edit `data/navigation.ts`. Contest years are added to the menu automatically.
 
 **Style a page:** create `page.module.css` next to its `page.tsx`, add `import styles from "./page.module.css";`, and use `className={styles.example}`. These styles only affect that page.

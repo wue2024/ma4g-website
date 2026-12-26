@@ -1,0 +1,55 @@
+.why {
+  margin-top: 2rem;
+}
+
+.columns {
+  columns: 24rem 2;
+  column-gap: 3rem;
+}
+
+.columns p {
+  margin: 0 0 1rem;
+}
+
+.section {
+  margin-top: 3.5rem;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 48rem) {
+  .games {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem 1.5rem;
+  }
+}
+
+.games li {
+  max-width: none;
+}
+
+/* One shape for every picture, so the names line up. */
+.games img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  padding: 1rem;
+  object-fit: contain;
+  background: #fff;
+}
+
+.games h3 {
+  margin: 0.75rem 0 0.25rem;
+}
+
+.games p {
+  margin: 0;
+}

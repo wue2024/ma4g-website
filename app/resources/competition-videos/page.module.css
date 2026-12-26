@@ -1,0 +1,52 @@
+.videos {
+  display: grid;
+  gap: 2.5rem 1.5rem;
+  margin-top: 2rem;
+}
+
+.videos h2 {
+  font-size: 1.375rem;
+}
+
+.videos iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: var(--color-midnight-purple);
+}
+
+@media (min-width: 48rem) {
+  .videos {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .videos section:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+.photos {
+  margin-top: 4rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: 2rem 1.5rem;
+}
+
+.grid figure {
+  margin: 0;
+}
+
+.grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.grid figcaption {
+  margin-top: 0.5rem;
+}

@@ -1,0 +1,46 @@
+.section {
+  margin-top: 3rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 48rem) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* A card left alone in the last row fills it. */
+  .card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  padding: 1.5rem;
+  background: var(--color-soft-lilac);
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  margin: 0;
+}
+
+/* Lines the facts up along the bottom of the cards. */
+.details {
+  margin: auto 0 0;
+  padding: 1rem 0 0;
+  list-style: none;
+  font-weight: 700;
+}
