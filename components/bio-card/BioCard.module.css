@@ -69,7 +69,22 @@
   cursor: pointer;
 }
 
+/* Just a photo, name and role. */
+.noBio {
+  grid-template-rows: auto;
+}
+
 @media (min-width: 40rem) {
+  .noBio:not(.large) {
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: 0.75rem;
+  }
+
+  .noBio:not(.large) .photo {
+    width: 7rem;
+  }
+
   .large {
     grid-template-columns: 12rem 1fr;
     column-gap: 2rem;

@@ -9,7 +9,8 @@ import type { PersonName } from "./people";
 
 export type Group = {
   title: string;
-  members: { name: PersonName; role?: string }[];
+  // photo is only needed to use a different one from people.ts.
+  members: { name: PersonName; role?: string; photo?: string }[];
 };
 
 // Our Team page: large cards at the top
@@ -88,18 +89,52 @@ export const teams: Group[] = [
   },
 ];
 
-// Alumni page
-export const alumni: Group[] = [
+// Alumni page: past presidents, newest first. Bios are not shown on this page.
+export const formerPresidents: Group = {
+  title: "Former Presidents",
+  members: [
+    { name: "Angie Huang", role: "Co-President, 2025" },
+    { name: "Sophia Jin", role: "Co-President, 2025", photo: "sophia-jin-2025.jpg" },
+    { name: "Maggie Bai", role: "Co-President, 2024" },
+    { name: "Chinmayi Goyal", role: "Co-President, 2024" },
+  ],
+};
+
+// Alumni page: past team leads by contest year, newest first.
+export const formerTeamLeads: Group[] = [
   {
-    title: "Former Presidents",
-    members: [],
+    title: "2025",
+    members: [
+      { name: "Ivy Guo", role: "Problem Set Team Lead" },
+      { name: "Andrea Chen", role: "Communications Team Lead" },
+      { name: "Alice Lee", role: "Marketing Team Lead" },
+      { name: "Lulu Wang-He", role: "Marketing Team Lead" },
+      { name: "Vaidehi Ramachandrula", role: "Head of Solutions Development" },
+    ],
   },
   {
-    title: "Former Team Leads",
-    members: [],
+    title: "2024",
+    members: [
+      { name: "Ivy Guo", role: "Problem Set Co-Lead" },
+      { name: "Sophia Jin", role: "Problem Set Co-Lead", photo: "sophia-jin-2025.jpg" },
+      { name: "Andrea Chen", role: "Communications Team Lead" },
+      { name: "Alice Lee", role: "Marketing Team Lead" },
+    ],
   },
   {
-    title: "Former Team Members",
-    members: [],
+    title: "2023",
+    members: [
+      { name: "Chinmayi Goyal", role: "Problem Set Team Lead and Technical Officer" },
+      { name: "Maggie Bai", role: "Communications Team Lead and Event Manager" },
+      { name: "Yunseo Ha", role: "Marketing Team Lead and Spokesperson" },
+      { name: "Snigtha Mohanraj", role: "Marketing Team Lead and Event Manager" },
+    ],
+  },
+  {
+    title: "2022",
+    members: [
+      { name: "Kira Lewis", role: "Head of Problem Set Development" },
+      { name: "Yunseo Ha", role: "Head of Marketing and Event Management" },
+    ],
   },
 ];

@@ -8,12 +8,12 @@
 //     bio: "Their bio.",
 //   },
 //
-// - Photos go in public/images/team/. No photo yet? Leave out the photo line.
+// - Photos go in public/images/team/. No photo or bio yet? Leave out that line.
 // - Inside a bio, type a quotation mark as \" and start a new paragraph with \n\n
 
 export type Person = {
   photo?: string;
-  bio: string;
+  bio?: string;
 };
 
 export const people = {
@@ -32,6 +32,12 @@ export const people = {
   "Adya Garg": {
     photo: "adya-garg.jpg",
     bio: "Adya Garg is a junior from Virginia at Briar Woods and the Academies of Loudoun, and this is her third year on the MA4G team. She is an avid math lover, with multiple achievements in competition math, including 4x AIME qualifier and Math Prize Olympiad qualifier. Outside of math, she is enthusiastic about robotics, competing in FRC for her third year. She hopes to inspire young girls around the world to discover the beauty of mathematics!",
+  },
+  "Alice Lee": {
+    photo: "alice-lee.jpg",
+  },
+  "Andrea Chen": {
+    photo: "andrea-chen.jpg",
   },
   "Angelina Wang": {
     photo: "angelina-wang.jpg",
@@ -53,6 +59,9 @@ export const people = {
     photo: "chelsea-lu.jpg",
     bio: "Chelsea Lu is a freshman at Edward W. Clark High School in Las Vegas, Nevada. She's been passionate about math and problem-solving and began competing in math contests in 2nd grade. She is an AIME qualifier and has participated in various STEM competitions, including MathCounts, Science Olympiad, and others. Beyond STEM, Chelsea loves playing piano and violin, varsity golf, and is a former national winner of SIFMA InvestWrite. She hopes to continue growing and learning from the MA4G team, and inspiring other young girls in STEM!",
   },
+  "Chinmayi Goyal": {
+    photo: "chinmayi-goyal.jpg",
+  },
   "Christina Lu": {
     photo: "christina-lu.jpg",
     bio: "Christina Lu is a sophomore at Acton-Boxborough Regional High School, Massachusetts. Alongside competing in math and computer science contests such as the AMC series and USACO, she is passionate about learning advanced math. Since attending Canada/USA Mathcamp, she has become particularly interested in group theory! The love she discovered for math now inspires her to encourage and support other girls pursuing STEM.",
@@ -72,6 +81,9 @@ export const people = {
   "Ella Zheng": {
     photo: "ella-zheng.jpg",
     bio: "Ella is a freshman at Monta Vista High School in California. She has participated in many math competitions, such as MATHCOUNTS, AMC, AIME, and college math tournaments such as BMT and SMT. Outside of math, Ella enjoys doing physics, playing the viola, and reading.",
+  },
+  "Ellie Su": {
+    photo: "ellie-su.jpg",
   },
   "Emma Yu": {
     photo: "emma-yu.jpg",
@@ -93,9 +105,15 @@ export const people = {
     photo: "helen-wan.jpg",
     bio: "Helen is a junior at Pine Creek High School in Colorado. She actively competes in math and physics competitions, including the AMC and AIME. She also conducts personal research in math and engineering. She loves STEM because of the logical process and explanation behind each answer. Outside of academics, she enjoys swimming, playing tennis, and unwinding with a good TV show.",
   },
+  "Ivy Guo": {
+    photo: "ivy-guo.jpg",
+  },
   "Kaylee Jeon": {
     photo: "kaylee-jeon.jpg",
     bio: "Kaylee Jeon is a current sophomore at James S. Rickards High school. She began her math journey in middle school and is an AIME qualifier. This is her second year working with the MA4G team. Kaylee loves that she is able to help encourage young girls to participate in STEM!",
+  },
+  "Kira Lewis": {
+    photo: "kira-lewis.jpg",
   },
   "Lily Ma": {
     photo: "lily-ma.jpg",
@@ -108,6 +126,9 @@ export const people = {
   "Lulu Wang-He": {
     photo: "lulu-wang-he.jpg",
     bio: "Lulu is a freshman at Davidson Academy Online with a passion for STEM and creative problem-solving. She was Alabama’s State MATHCOUNTS Champion, a recipient of the Maryam Mirzakhani Certificate of Excellence, a first place winner at Alabama Science & Engineering Fair, and a Thermo-Fisher JIC Top 300 Finalist. Besides STEM, she enjoys writing, with recognitions such as 2x Finalist and Very High Commendation in the John Locke Institute's Philosophical Essay Competition. Outside of academics, she plays tennis and soccer, and enjoys acrylic painting. A strong advocate for girls in science, she hopes MA4G will inspire the next generation of female STEM leaders.",
+  },
+  "Maggie Bai": {
+    photo: "maggie-bai.jpg",
   },
   "Manalee Chowdhury": {
     photo: "manalee-chowdhury.jpg",
@@ -141,6 +162,9 @@ export const people = {
     photo: "sahanya-pallikonda.jpg",
     bio: "Sahanya Pallikonda is a freshman at Kennedy High School in Fremont, CA. She has been doing competition math for around three years and has thrived in a couple math and coding competitions along the way, including USACO and the AMC series. She has qualified for AIME and MP4G three times, as well as USAJMO. Outside of math, she really enjoys coding, science, and physics. In her free time, she loves to sing, play basketball, piano, and saxophone, and play with her guinea pig. She also strongly believes that encouraging girls to pursue STEM is very important and loves to support this cause by taking part in organizations like MA4G.",
   },
+  "Snigtha Mohanraj": {
+    photo: "snigtha-mohanraj.jpg",
+  },
   "Sophia Jin": {
     photo: "sophia-jin.jpg",
     bio: "Sophia Jin is a freshman at Harvard. She started doing competition math in middle school. Sophia has qualified for AIME multiple times. Outside of math, she plays violin in the University of Iowa Symphony Orchestra. Sophia hopes that the MA4G competition will foster young girls' love for math and AI.",
@@ -153,6 +177,9 @@ export const people = {
     photo: "thanishkka-vijayabaskar.jpg",
     bio: "Thanishkka Vijayabaskar is a sophomore at South Forsyth High School in Georgia. She has been participating in math competitions from a very young age, scoring high in MATHCOUNTS and the AMC series. Her passion lies in STEM, particularly in building innovative and impactful projects with code. Her favorite place to be is at a hackathon, collaborating with others and solving problems. Outside of academics, she is also one of the top flute players in the state and enjoys reading novels and playing with her little sister. She is proud to be a part of the MA4G team and empower the next generation of brilliant women.",
   },
+  "Vaidehi Ramachandrula": {
+    photo: "vaidehi-ramachandrula.jpg",
+  },
   "Violette Yang": {
     photo: "violette-yang.jpg",
     bio: "Violette Yang is a freshman at River Hill High School in Maryland. She has been competing in math competitions since fifth grade and is an AIME qualifier and two-time MA4G contestant. She hopes that MA4G can help empower more young girls’ interest in STEM. Outside of math, Violette is a software member on an all-girls FTC robotics team that was on the Winning Alliance from the Chesapeake region. She also enjoys playing violin, dancing, and listening to music.",
@@ -160,6 +187,9 @@ export const people = {
   "Yunong Wu": {
     photo: "yunong-wu.jpg",
     bio: "Yunong Wu is a sophomore at Rye Country Day School from New York and has been on the MA4G team for 2 years. She has participated in various competitions such as USAJMO, USAMO, USAPhO, and the Math Prize for Girls Olympiad. Outside of math and science, Yunong loves to play club and varsity ice hockey as well as the flute and piano.",
+  },
+  "Yunseo Ha": {
+    photo: "yunseo-ha.jpg",
   },
   "Yuvika Kandel": {
     photo: "yuvika-kandel.jpg",

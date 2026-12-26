@@ -25,29 +25,25 @@ Also ask whether they are happy to have their name, photo and bio online.
 1. **Add new photos.** Open the photo folder and choose **Add file**, then **Upload files**. Name each photo like `first-last.jpg`, in lowercase.
 2. **Add new people to `people.ts`.** Copy the example at the top of the file and fill it in.
 3. **Update bios in `people.ts`** for returning members.
-4. **Move people who left to alumni in `roster.ts`.** Cut their line and paste it into an alumni group near the bottom. Their bio and photo stay where they are.
+4. **Add last year's leaders to alumni in `roster.ts`.** Past presidents go in `formerPresidents`. Past team leads go in `formerTeamLeads`, under their contest year. The Alumni page shows only names, roles and photos. Leave their bio and photo where they are. For other members who left, just delete their line.
 5. **Add new members to `roster.ts`.** Copy a line in their team and change the name and role. Put team leads first.
 6. **Update the presidents** at the top of `roster.ts`, including the "Outgoing" and "Incoming" titles.
 7. **Check the site.** Look at the Our Team and Alumni pages.
 
 ## Example
 
-This moves Adya to alumni. Cut this line from the Problem Set Team:
-
-```ts
-{ name: "Adya Garg", role: "Team Lead" },
-```
-
-Then paste it into an alumni group:
+This adds a new year of team leads. Paste it at the top of `formerTeamLeads`, so the newest year comes first:
 
 ```ts
 {
-  title: "Former Team Leads",
+  title: "2026",
   members: [
-    { name: "Adya Garg", role: "Team Lead" },
+    { name: "Adya Garg", role: "Problem Set Team Lead" },
   ],
 },
 ```
+
+If Adya has left the team, also delete her line from the Problem Set Team. If she is staying, keep it.
 
 ## Removing someone completely
 

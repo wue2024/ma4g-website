@@ -1,0 +1,4 @@
+/* Keeps the years closer together than whole sections. */
+.leads > section {
+  margin-block: 1.5rem 2.5rem;
+}

@@ -17,11 +17,11 @@ type Props = Person & {
 
 export default function BioCard({ name, role, photo, bio, large = false }: Props) {
   const [expanded, setExpanded] = useState(false);
-  const collapsible = !large && bio.length > LONG_BIO;
+  const collapsible = !large && bio !== undefined && bio.length > LONG_BIO;
   const photoSize = large ? 192 : 112;
 
   return (
-    <article className={`${styles.card} ${large ? styles.large : ""}`}>
+    <article className={`${styles.card} ${large ? styles.large : ""} ${bio ? "" : styles.noBio}`}>
       {photo ? (
         <Image
           className={styles.photo}
@@ -39,22 +39,24 @@ export default function BioCard({ name, role, photo, bio, large = false }: Props
         <h3>{name}</h3>
         {role && <p>{role}</p>}
       </div>
-      <div className={styles.about}>
-        <p className={`${styles.bio} ${collapsible && !expanded ? styles.clamped : ""}`}>
-          {bio}
-        </p>
-        {collapsible && (
-          <button
-            type="button"
-            className={styles.toggle}
-            aria-expanded={expanded}
-            aria-label={`${expanded ? "Read less" : "Read more"} about ${name}`}
-            onClick={() => setExpanded(!expanded)}
-          >
-            {expanded ? "Read less" : "Read more"}
-          </button>
-        )}
-      </div>
+      {bio && (
+        <div className={styles.about}>
+          <p className={`${styles.bio} ${collapsible && !expanded ? styles.clamped : ""}`}>
+            {bio}
+          </p>
+          {collapsible && (
+            <button
+              type="button"
+              className={styles.toggle}
+              aria-expanded={expanded}
+              aria-label={`${expanded ? "Read less" : "Read more"} about ${name}`}
+              onClick={() => setExpanded(!expanded)}
+            >
+              {expanded ? "Read less" : "Read more"}
+            </button>
+          )}
+        </div>
+      )}
     </article>
   );
 }
