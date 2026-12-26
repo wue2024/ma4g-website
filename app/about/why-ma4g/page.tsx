@@ -50,16 +50,18 @@ export default function WhyMA4GPage() {
                 />
               </a>
               <figcaption>
-                {caption}{" "}
-                <a href={source.url}>
-                  {source.name}, {source.year}
-                </a>
-                {license && (
-                  <>
-                    {" "}
-                    (<a href={license.url}>{license.name}</a>)
-                  </>
-                )}
+                {caption}
+                <span className={styles.credit}>
+                  <a href={source.url}>
+                    {source.name}, {source.year}
+                  </a>
+                  {license && (
+                    <>
+                      {" "}
+                      (<a href={license.url}>{license.name}</a>)
+                    </>
+                  )}
+                </span>
               </figcaption>
             </figure>
           ))}
@@ -69,22 +71,25 @@ export default function WhyMA4GPage() {
       <section className={styles.section}>
         <h2>Research</h2>
         <div className={styles.studies}>
-          {studies.map(({ title, text, source, scoreCharts, gapChart, note }) => (
-            <article key={title} className={styles.columns}>
-              <div>
-                <h3>{title}</h3>
+          {studies.map(({ title, text, source, scoreCharts, gapChart }) => (
+            <article key={title} className={styles.study}>
+              <div className={styles.columns}>
+                <div>
+                  <h3>{title}</h3>
+                  <a href={source.url}>
+                    {source.name}, {source.year}
+                  </a>
+                </div>
                 <p>{text}</p>
-                <a href={source.url}>
-                  {source.name}, {source.year}
-                </a>
               </div>
-              <div>
-                {gapChart && <GapChart {...gapChart} />}
-                {note && <p className={styles.note}>{note}</p>}
-              </div>
-              {scoreCharts?.map((chart) => (
-                <ScoreLineChart key={chart.title} {...chart} />
-              ))}
+              {gapChart && <GapChart {...gapChart} />}
+              {scoreCharts && (
+                <div className={styles.columns}>
+                  {scoreCharts.map((chart) => (
+                    <ScoreLineChart key={chart.title} {...chart} />
+                  ))}
+                </div>
+              )}
             </article>
           ))}
         </div>

@@ -17,12 +17,14 @@ export type Stat = {
 export type ScoreChart = {
   title: string;
   points: { year: number; girls: number; boys: number }[];
+  note?: string; // appears under the graph
 };
 
 // Shows who was ahead at each point. Use a minus sign when girls were ahead.
 export type GapChartData = {
   title: string;
   points: { label: string; boysAhead: number }[];
+  note?: string; // appears under the graph
 };
 
 // A graph made by someone else, shown as a picture.
@@ -41,10 +43,9 @@ export type Study = {
   title: string;
   text: string;
   source: Source;
-  // Graphs are optional. The note appears beside the text on desktop.
+  // Graphs are optional.
   scoreCharts?: ScoreChart[];
   gapChart?: GapChartData;
-  note?: string;
 };
 
 export const stats: Stat[] = [
@@ -122,8 +123,8 @@ export const studies: Study[] = [
         { label: "After four months", boysAhead: 0.05 },
         { label: "After one year", boysAhead: 0.22 },
       ],
+      note: "Measured in standard deviations, for children who started first grade in 2018.",
     },
-    note: "Measured in standard deviations, for children who started first grade in 2018.",
   },
   {
     title: "The gap is back in U.S. middle schools",
@@ -146,6 +147,7 @@ export const studies: Study[] = [
           { year: 2019, girls: 529, boys: 540 },
           { year: 2023, girls: 508, boys: 526 },
         ],
+        note: "Average U.S. scores on a scale of 0 to 1,000.",
       },
       {
         title: "Eighth grade math scores",
@@ -159,8 +161,8 @@ export const studies: Study[] = [
           { year: 2019, girls: 517, boys: 514 },
           { year: 2023, girls: 481, boys: 495 },
         ],
+        note: "The differences in 1995 and from 2007 to 2019 were not statistically significant. The U.S. fell short of the test's participation guidelines in 2023.",
       },
     ],
-    note: "Average U.S. scores on a scale of 0 to 1,000. In eighth grade, the differences in 1995 and from 2007 to 2019 were not statistically significant. The U.S. fell short of the test's participation guidelines for eighth grade in 2023.",
   },
 ];

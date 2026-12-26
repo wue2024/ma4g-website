@@ -16,7 +16,7 @@ const SERIES = [
   { key: "girls", label: "Girls", className: styles.girls },
 ] as const;
 
-export default function ScoreLineChart({ title, points }: ScoreChart) {
+export default function ScoreLineChart({ title, points, note }: ScoreChart) {
   const [active, setActive] = useState<number | null>(null);
   const first = points[0].year;
   const last = points[points.length - 1];
@@ -131,6 +131,7 @@ export default function ScoreLineChart({ title, points }: ScoreChart) {
           </tbody>
         </table>
       </details>
+      {note && <p className={styles.note}>{note}</p>}
     </figure>
   );
 }

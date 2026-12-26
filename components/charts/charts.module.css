@@ -8,6 +8,12 @@
   font-weight: 700;
 }
 
+/* The caption under a graph */
+.note {
+  margin: 0.75rem 0 0;
+  font-size: 0.9375rem;
+}
+
 /* Line graph */
 
 .readout {
@@ -96,16 +102,30 @@
   font-weight: 700;
 }
 
-.gaps dd {
+.lead {
   margin: 0;
 }
 
 /* The side margins leave room for half a dot. */
 .track {
   position: relative;
-  display: block;
   height: 1.5rem;
   margin: 0.25rem 0.5rem 0;
+}
+
+/* On desktop, the labels sit to the left of the lines. */
+@media (min-width: 48rem) {
+  .gaps > div {
+    display: grid;
+    grid-template-columns: 12rem 1fr;
+    align-items: center;
+  }
+
+  .track {
+    grid-area: 1 / 2 / span 2;
+    height: 100%;
+    margin-block: 0;
+  }
 }
 
 .zero,
