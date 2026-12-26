@@ -1,8 +1,8 @@
-.section {
-  margin-top: 3rem;
+.group {
+  margin-block: 3rem;
 }
 
-.leaders,
+.large,
 .members {
   display: grid;
   gap: 1.5rem;

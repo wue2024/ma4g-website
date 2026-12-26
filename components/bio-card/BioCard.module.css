@@ -16,6 +16,16 @@
   object-position: 50% 25%;
 }
 
+/* Shows the first initial when someone has no photo. */
+.noPhoto {
+  display: grid;
+  place-items: center;
+  background: var(--color-lavender);
+  color: var(--color-deep-purple);
+  font-size: 3rem;
+  font-weight: 700;
+}
+
 .heading {
   min-width: 0;
 }
@@ -34,7 +44,7 @@
   align-self: start;
 }
 
-/* pre-line shows the line breaks written in data/team.ts. */
+/* pre-line shows the line breaks written in data/people.ts. */
 .bio {
   margin: 0;
   white-space: pre-line;
