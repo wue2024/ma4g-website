@@ -62,6 +62,10 @@ The comment inside each page lists what it still needs.
 
 **Update the resource pages:** each page has its own file in `data/resources/`: `calendar.ts`, `summer-programs.ts`, `online-resources.ts`, `quotes.ts`, `videos.ts` and `games.ts`. Copy an entry, change the text and save. Pictures go in `public/images/resources`. Update the calendar and summer program dates every winter.
 
+**Post a newsletter:** put a picture in `public/images/newsletter`. Copy a file in `data/newsletters/`, name it like `january-2027.md` and replace the text. In that file, `##` starts a section heading, `**words**` is bold, `*words*` is italic and `[words](link)` makes a link. Keep the wording exactly as the newsletter team wrote it. Then add an entry at the top of the list in `data/newsletters.ts`, with a `slug` that matches the file name without `.md`.
+
+**Connect the newsletter form:** the form is in `components/newsletter-signup/`. It does not save or send anything yet, and tells visitors so. The connection goes in `subscribe.ts`.
+
 **Change the navbar links:** edit `data/navigation.ts`. Contest years are added to the menu automatically.
 
 **Style a page:** create `page.module.css` next to its `page.tsx`, add `import styles from "./page.module.css";`, and use `className={styles.example}`. These styles only affect that page.
@@ -79,8 +83,8 @@ The comment inside each page lists what it still needs.
 ## Still to do
 
 * Content and design for every page
-* Newsletter sign-up form and popup on every page
-* Newsletter backend: subscriber database, sending emails, password-protected posting page, moving over current subscribers
+* Newsletter sign-up popup, and the sign-up form at the bottom of every page
+* Newsletter backend: connecting the sign-up form, subscriber database, sending emails, password-protected posting page, moving over current subscribers
 * LaTeX support for the challenge problems
 * Hosting and connecting mathandai4girls.org
 

@@ -1,0 +1,32 @@
+/* A centered column, because this page is for reading. */
+.post {
+  max-width: 46rem;
+  margin-inline: auto;
+}
+
+.post h2 {
+  margin-top: 3rem;
+}
+
+.post a {
+  overflow-wrap: anywhere;
+}
+
+.post img {
+  display: block;
+  margin-block: 1.5rem;
+}
+
+.post hr {
+  margin-block: 2rem;
+  border: 0;
+  border-top: 1px solid var(--color-lavender);
+}
+
+.post li {
+  margin-block: 0.5rem;
+}
+
+.post summary {
+  cursor: pointer;
+}
