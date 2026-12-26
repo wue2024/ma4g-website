@@ -58,6 +58,8 @@ The comment inside each page lists what it still needs.
 
 **Update team members or move them to alumni:** follow [docs/updating-the-team.md](docs/updating-the-team.md).
 
+**Update the numbers and studies on Why MA4G?:** edit `data/research.ts`. Link every number to the source you found it in.
+
 **Change the navbar links:** edit `data/navigation.ts`. Contest years are added to the menu automatically.
 
 **Style a page:** create `page.module.css` next to its `page.tsx`, add `import styles from "./page.module.css";`, and use `className={styles.example}`. These styles only affect that page.
