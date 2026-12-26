@@ -36,7 +36,7 @@ export default function WhyMA4GPage() {
             </li>
           ))}
         </ul>
-        <div className={styles.charts}>
+        <div className={`${styles.columns} ${styles.graphImages}`}>
           {graphImages.map(({ file, width, height, alt, caption, source, license }) => (
             <figure key={file} className={styles.graphImage}>
               {/* Opens the full-size graph, which helps on phones. */}
@@ -70,19 +70,21 @@ export default function WhyMA4GPage() {
         <h2>Research</h2>
         <div className={styles.studies}>
           {studies.map(({ title, text, source, scoreCharts, gapChart, note }) => (
-            <article key={title}>
-              <h3>{title}</h3>
-              <p>{text}</p>
-              <a href={source.url}>
-                {source.name}, {source.year}
-              </a>
-              <div className={styles.charts}>
-                {gapChart && <GapChart {...gapChart} />}
-                {scoreCharts?.map((chart) => (
-                  <ScoreLineChart key={chart.title} {...chart} />
-                ))}
+            <article key={title} className={styles.columns}>
+              <div>
+                <h3>{title}</h3>
+                <p>{text}</p>
+                <a href={source.url}>
+                  {source.name}, {source.year}
+                </a>
               </div>
-              {note && <p className={styles.note}>{note}</p>}
+              <div>
+                {gapChart && <GapChart {...gapChart} />}
+                {note && <p className={styles.note}>{note}</p>}
+              </div>
+              {scoreCharts?.map((chart) => (
+                <ScoreLineChart key={chart.title} {...chart} />
+              ))}
             </article>
           ))}
         </div>

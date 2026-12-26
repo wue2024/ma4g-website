@@ -41,7 +41,7 @@ export type Study = {
   title: string;
   text: string;
   source: Source;
-  // Graphs are optional. The note appears under them.
+  // Graphs are optional. The note appears beside the text on desktop.
   scoreCharts?: ScoreChart[];
   gapChart?: GapChartData;
   note?: string;
