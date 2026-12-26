@@ -1,0 +1,124 @@
+.figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.title {
+  color: var(--color-deep-purple);
+  font-weight: 700;
+}
+
+/* Line graph */
+
+.readout {
+  margin: 0.25rem 0 0.5rem;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: pan-y;
+}
+
+.boys {
+  --series: var(--color-royal-purple);
+}
+
+.girls {
+  --series: var(--color-magenta-pink);
+}
+
+.line {
+  fill: none;
+  stroke: var(--series);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.dot {
+  fill: var(--series);
+  stroke: var(--color-cream-white);
+  stroke-width: 2;
+}
+
+.grid {
+  stroke: var(--color-soft-lilac);
+}
+
+.crosshair {
+  stroke: var(--color-midnight-purple);
+}
+
+.axis,
+.endLabel {
+  fill: var(--color-midnight-purple);
+  font-size: 13px;
+}
+
+.endLabel {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.details {
+  margin-top: 0.5rem;
+}
+
+.details summary {
+  color: var(--color-royal-purple);
+  cursor: pointer;
+}
+
+.table {
+  margin-top: 0.5rem;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 0.25rem 1.5rem 0.25rem 0;
+  border-bottom: 1px solid var(--color-soft-lilac);
+  text-align: left;
+}
+
+/* Bar graph */
+
+.bars {
+  margin: 1rem 0 0;
+}
+
+.barRow + .barRow {
+  margin-top: 1rem;
+}
+
+/* The right margin leaves room for the value after the longest bar. */
+.track {
+  position: relative;
+  height: 1.5rem;
+  margin: 0.25rem 3.5rem 0 0;
+}
+
+.bar,
+.zero {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+
+.bar {
+  background: var(--color-royal-purple);
+}
+
+.zero {
+  top: -0.25rem;
+  bottom: -0.25rem;
+  width: 1px;
+  background: var(--color-midnight-purple);
+}
+
+.barValue {
+  position: absolute;
+  padding-left: 0.5rem;
+  font-weight: 700;
+}

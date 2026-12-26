@@ -45,8 +45,7 @@
 
 .studies {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
-  gap: 2rem 3rem;
+  gap: 3rem;
 }
 
 .studies h3 {
@@ -55,4 +54,27 @@
 
 .studies p {
   margin: 0 0 0.75rem;
+}
+
+.graphImage {
+  margin: 0;
+}
+
+.graphImage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.75rem;
+}
+
+/* Two graphs side by side on desktop, one per row on phones. */
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+  gap: 2rem 3rem;
+  margin-top: 1.5rem;
+}
+
+.studies .note {
+  margin: 1rem 0 0;
 }

@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import { stats, studies } from "@/data/research";
+import Image from "next/image";
+import BarChart from "@/components/charts/BarChart";
+import ScoreLineChart from "@/components/charts/ScoreLineChart";
+import { graphImages, stats, studies } from "@/data/research";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = { title: "Why MA4G?" };
@@ -33,18 +36,53 @@ export default function WhyMA4GPage() {
             </li>
           ))}
         </ul>
+        <div className={styles.charts}>
+          {graphImages.map(({ file, width, height, alt, caption, source, license }) => (
+            <figure key={file} className={styles.graphImage}>
+              {/* Opens the full-size graph, which helps on phones. */}
+              <a href={`/images/why-ma4g/${file}`}>
+                <Image
+                  src={`/images/why-ma4g/${file}`}
+                  alt={alt}
+                  width={width}
+                  height={height}
+                  sizes="(min-width: 60rem) 34rem, 100vw"
+                />
+              </a>
+              <figcaption>
+                {caption}{" "}
+                <a href={source.url}>
+                  {source.name}, {source.year}
+                </a>
+                {license && (
+                  <>
+                    {" "}
+                    (<a href={license.url}>{license.name}</a>)
+                  </>
+                )}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
       </section>
 
       <section className={styles.section}>
         <h2>Research</h2>
         <div className={styles.studies}>
-          {studies.map(({ title, text, source }) => (
+          {studies.map(({ title, text, source, scoreCharts, barChart, note }) => (
             <article key={title}>
               <h3>{title}</h3>
               <p>{text}</p>
               <a href={source.url}>
                 {source.name}, {source.year}
               </a>
+              <div className={styles.charts}>
+                {barChart && <BarChart {...barChart} />}
+                {scoreCharts?.map((chart) => (
+                  <ScoreLineChart key={chart.title} {...chart} />
+                ))}
+              </div>
+              {note && <p className={styles.note}>{note}</p>}
             </article>
           ))}
         </div>
