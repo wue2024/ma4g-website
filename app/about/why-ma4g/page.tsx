@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import BarChart from "@/components/charts/BarChart";
+import GapChart from "@/components/charts/GapChart";
 import ScoreLineChart from "@/components/charts/ScoreLineChart";
 import { graphImages, stats, studies } from "@/data/research";
 import styles from "./page.module.css";
@@ -69,7 +69,7 @@ export default function WhyMA4GPage() {
       <section className={styles.section}>
         <h2>Research</h2>
         <div className={styles.studies}>
-          {studies.map(({ title, text, source, scoreCharts, barChart, note }) => (
+          {studies.map(({ title, text, source, scoreCharts, gapChart, note }) => (
             <article key={title}>
               <h3>{title}</h3>
               <p>{text}</p>
@@ -77,7 +77,7 @@ export default function WhyMA4GPage() {
                 {source.name}, {source.year}
               </a>
               <div className={styles.charts}>
-                {barChart && <BarChart {...barChart} />}
+                {gapChart && <GapChart {...gapChart} />}
                 {scoreCharts?.map((chart) => (
                   <ScoreLineChart key={chart.title} {...chart} />
                 ))}

@@ -82,43 +82,56 @@
   text-align: left;
 }
 
-/* Bar graph */
+/* Gap graph */
 
-.bars {
+.gaps {
   margin: 1rem 0 0;
 }
 
-.barRow + .barRow {
-  margin-top: 1rem;
+.gaps > div + div {
+  margin-top: 1.25rem;
 }
 
-/* The right margin leaves room for the value after the longest bar. */
+.gaps dt {
+  font-weight: 700;
+}
+
+.gaps dd {
+  margin: 0;
+}
+
+/* The side margins leave room for half a dot. */
 .track {
   position: relative;
+  display: block;
   height: 1.5rem;
-  margin: 0.25rem 3.5rem 0 0;
+  margin: 0.25rem 0.5rem 0;
 }
 
-.bar,
-.zero {
+.zero,
+.stem,
+.gapDot {
   position: absolute;
+}
+
+.zero {
   top: 0;
   bottom: 0;
-}
-
-.bar {
-  background: var(--color-royal-purple);
-}
-
-.zero {
-  top: -0.25rem;
-  bottom: -0.25rem;
   width: 1px;
   background: var(--color-midnight-purple);
 }
 
-.barValue {
-  position: absolute;
-  padding-left: 0.5rem;
-  font-weight: 700;
+.stem {
+  top: calc(50% - 1.5px);
+  height: 3px;
+  background: var(--series);
+}
+
+.gapDot {
+  top: 50%;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: var(--series);
+  transform: translate(-50%, -50%);
 }

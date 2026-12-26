@@ -19,10 +19,10 @@ export type ScoreChart = {
   points: { year: number; girls: number; boys: number }[];
 };
 
-// A bar graph with one bar per label.
-export type BarChartData = {
+// Shows who was ahead at each point. Use a minus sign when girls were ahead.
+export type GapChartData = {
   title: string;
-  bars: { label: string; value: number }[];
+  points: { label: string; boysAhead: number }[];
 };
 
 // A graph made by someone else, shown as a picture.
@@ -43,7 +43,7 @@ export type Study = {
   source: Source;
   // Graphs are optional. The note appears under them.
   scoreCharts?: ScoreChart[];
-  barChart?: BarChartData;
+  gapChart?: GapChartData;
   note?: string;
 };
 
@@ -115,15 +115,15 @@ export const studies: Study[] = [
       url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618463",
     },
     // Table 1, Maths, 2018 (T1, T2 and T3)
-    barChart: {
-      title: "How far boys were ahead in math",
-      bars: [
-        { label: "Start of first grade", value: -0.02 },
-        { label: "After four months", value: 0.05 },
-        { label: "After one year", value: 0.22 },
+    gapChart: {
+      title: "Who was ahead in math",
+      points: [
+        { label: "Start of first grade", boysAhead: -0.02 },
+        { label: "After four months", boysAhead: 0.05 },
+        { label: "After one year", boysAhead: 0.22 },
       ],
     },
-    note: "Measured in standard deviations, for children who started first grade in 2018. Below zero means girls were ahead.",
+    note: "Measured in standard deviations, for children who started first grade in 2018.",
   },
   {
     title: "The gap is back in U.S. middle schools",
