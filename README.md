@@ -23,7 +23,7 @@ Before pushing, run `npm run build` to catch errors.
 * `app/`: pages. The folder path is the URL, and `page.tsx` is the page.
 * `app/layout.tsx`: wraps every page with the navbar, footer and shared styles
 * `components/`: reusable pieces, one folder each
-* `data/`: content that repeats, such as contest years and the navbar menu
+* `data/`: content that repeats, such as team members, contest years and the navbar menu
 * `styles/variables.css`: colors, fonts and page width
 * `styles/base.css`: default styles for every page
 * `public/`: images and fonts. `public/images/logo.png` is used as `/images/logo.png`.
@@ -54,6 +54,8 @@ The comment inside each page lists what it still needs.
 ## Common changes
 
 **Edit the navbar or footer:** change its files in `components/`. Every page updates.
+
+**Add, edit or remove a team member:** edit `data/team.ts`; the steps are at the top of the file. Photos go in `public/images/team/` and look best square, at least 400 pixels wide.
 
 **Change the navbar links:** edit `data/navigation.ts`. Contest years are added to the menu automatically.
 

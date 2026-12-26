@@ -1,0 +1,14 @@
+.section {
+  margin-top: 3rem;
+}
+
+.leaders,
+.members {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* As many equal columns as fit: one on phones, three on desktop. */
+.members {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+}
