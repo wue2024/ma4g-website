@@ -562,7 +562,7 @@ export const contests: Contest[] = [
     links: [
       {"label": "Problem Set", "href": "/contests/2023/problem-set.pdf"},
       {"label": "Solutions", "href": "/contests/2023/solutions.pdf"},
-      {"label": "Award ceremony presentation", "href": "/contests/2023/presentation.pptx"},
+      {"label": "Award ceremony presentation", "href": "/contests/2023/presentation.pdf"},
       {"label": "Trivia Kahoot", "href": "https://create.kahoot.it/share/ma4g-award-ceremony-kahoot/224cc502-9f25-458d-af99-8a68ed8739d4"},
       {"label": "Math Kahoot", "href": "https://create.kahoot.it/share/2023-math-and-ai-4-girls-math-kahoot/71c5b468-cf5b-4dc2-a959-19ce925b7db8"},
     ],
