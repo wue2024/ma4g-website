@@ -1,0 +1,233 @@
+.archive {
+  min-width: 0;
+}
+
+.header {
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid var(--color-lavender);
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  text-underline-offset: 0.2em;
+}
+
+.header h1 { margin-bottom: 1.5rem; }
+
+.yearNav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.yearNav a {
+  display: block;
+  min-width: 4.375rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--color-lavender);
+  color: var(--color-deep-purple);
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.yearNav a:hover { background: var(--color-soft-lilac); }
+.yearNav a[aria-current="page"] {
+  border-color: var(--color-deep-purple);
+  background: var(--color-deep-purple);
+  color: var(--color-cream-white);
+}
+
+.section {
+  margin-block: clamp(2.5rem, 5vw, 4rem);
+}
+
+.section:last-child { margin-bottom: 0; }
+
+.section h2 { margin-bottom: 1.5rem; }
+
+.ceremony { max-width: 54rem; }
+.ceremony iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: var(--color-midnight-purple);
+}
+
+.ceremony p { margin: 0.75rem 0 0; }
+
+.notice {
+  max-width: 54rem;
+  border-left: 4px solid var(--color-royal-purple);
+  background: var(--color-soft-lilac);
+  padding: 1.25rem 1.5rem;
+}
+.notice p { margin: 0 0 0.5rem; }
+
+.resultGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.resultGroup {
+  min-width: 0;
+  border: 1px solid var(--color-lavender);
+  background: var(--color-cream-white);
+  padding: 0 1.25rem 0.5rem;
+}
+
+.resultGroup h3 {
+  margin: 0 -1.25rem 0;
+  padding: 0.9rem 1.25rem;
+  background: var(--color-deep-purple);
+  color: var(--color-cream-white);
+  font-size: 1.375rem;
+}
+
+.recipients {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.recipient,
+.rankedRecipient {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  max-width: none;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--color-soft-lilac);
+}
+
+.recipient:last-child,
+.rankedRecipient:last-child { border-bottom: 0; }
+
+.place {
+  flex: 0 0 2rem;
+  color: var(--color-deep-purple);
+  font-weight: 700;
+}
+
+.person { display: flex; flex-direction: column; min-width: 0; }
+
+.name { font-weight: 700; overflow-wrap: anywhere; }
+.detail { font-size: 0.9375rem; color: var(--color-midnight-purple); }
+
+.mentions,
+.awards {
+  margin-top: 2rem;
+}
+
+.mentions {
+  border-top: 2px solid var(--color-lavender);
+  padding-top: 1.5rem;
+}
+
+.compact {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 1.5rem;
+}
+
+.compact .recipient,
+.compact .rankedRecipient {
+  border-bottom: 1px solid var(--color-soft-lilac);
+}
+
+.awardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.award {
+  min-width: 0;
+  border-top: 4px solid var(--color-royal-purple);
+  background: var(--color-soft-lilac);
+  padding: 1rem 1.25rem;
+}
+
+.award h4 {
+  font-family: var(--font-heading);
+  color: var(--color-deep-purple);
+  font-size: 1.125rem;
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+}
+
+.award p { margin: 0 0 0.5rem; }
+.award .recipient,
+.award .rankedRecipient { border-color: var(--color-lavender); padding-block: 0.6rem; }
+
+.thanksGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2rem;
+  margin: 0;
+}
+
+.thanksGrid > div {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--color-lavender);
+}
+
+.thanksGrid dt {
+  color: var(--color-deep-purple);
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+}
+
+.thanksGrid dd { margin: 0; overflow-wrap: break-word; }
+
+.resourceGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.875rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resourceGrid li { min-width: 0; max-width: none; }
+.resourceLink,
+.unavailableResource {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 4.75rem;
+  height: 100%;
+  gap: 0.15rem;
+  padding: 0.875rem 1.125rem;
+  border: 1px solid var(--color-lavender);
+  background: var(--color-soft-lilac);
+  font-weight: 700;
+  color: var(--color-deep-purple);
+  text-underline-offset: 0.18em;
+}
+.resourceLink:hover { background: var(--color-lavender); }
+.unavailableResource { background: transparent; color: var(--color-midnight-purple); }
+.fileType { font-size: 0.875rem; font-weight: 400; text-decoration: none; }
+
+@media (max-width: 56rem) {
+  .compact,
+  .awardGrid,
+  .resourceGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 38rem) {
+  .resultGrid,
+  .awardGrid,
+  .thanksGrid,
+  .resourceGrid { grid-template-columns: 1fr; }
+  .compact { grid-template-columns: 1fr; }
+  .yearNav ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .yearNav a { min-width: 0; padding-inline: 0.6rem; }
+}
