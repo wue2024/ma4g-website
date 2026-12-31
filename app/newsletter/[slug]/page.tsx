@@ -9,13 +9,11 @@ import styles from "./page.module.css";
 
 type Props = { params: Promise<{ slug: string }> };
 
-// Only the newsletters listed in data/newsletters.ts have a page.
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return newsletters.map(({ slug }) => ({ slug }));
 }
 
+// Only the newsletters listed in data/newsletters.json have a page.
 async function getNewsletter(params: Props["params"]) {
   const { slug } = await params;
   const newsletter = newsletters.find((item) => item.slug === slug);

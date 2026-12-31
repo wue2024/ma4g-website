@@ -2,16 +2,18 @@
 
 import { useId, useState } from "react";
 import styles from "./NewsletterSignup.module.css";
-import { subscribe } from "./subscribe";
+import { subscribe, type SubscribeResult } from "./subscribe";
 
-type Status = "ready" | "sending" | "subscribed" | "not-connected" | "failed";
+type Status = "ready" | "sending" | SubscribeResult;
 
 const messages: Record<Status, string> = {
   ready: "",
   sending: "",
   subscribed: "You're subscribed! Look out for the next newsletter in your inbox.",
   "not-connected": "Sign-ups aren't open yet, so you haven't been added. Please check back soon.",
-  failed: "Something went wrong and you weren't added. Please try again.",
+  "not-added":
+    "We couldn't add that address. Please use the “Email us” link at the bottom of the page.",
+  failed: "Something went wrong and you weren't added. Please check your email address and try again.",
 };
 
 // The newsletter sign-up form. It can go on any page.

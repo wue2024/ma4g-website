@@ -18,9 +18,7 @@ function getOpening(text: string) {
 
 // Owner: Thanishkka
 // To add a newsletter, see "Post a newsletter" in the README.
-// TODO:
-// - Connect the sign-up form (components/newsletter-signup/subscribe.ts)
-// - Sign-up popup, and the form at the bottom of every page
+// TODO: sign-up popup, and the form at the bottom of every page
 export default async function NewsletterPage() {
   const posts = await Promise.all(
     newsletters.map(async (newsletter) => ({
