@@ -2,6 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { emailSubscribers, isKitConnected } from "@/lib/kit";
+import { getNetwork, isUnderLimit, resetLimit } from "@/lib/limits";
 import { endSession, isLoggedIn, startSession } from "./session";
 import { canSave, saveNewsletter, savePicture } from "./storage";
 
@@ -17,7 +18,14 @@ export type PostResult =
   | { slug?: string; email: "sent" | "draft" | "not-connected" | "failed" };
 
 export async function logIn(_previous: string, form: FormData) {
-  if (await startSession(String(form.get("password") ?? ""))) redirect("/post-newsletter");
+  // After 5 wrong passwords from one network, even the right one has to wait.
+  const limitName = `login:${await getNetwork()}`;
+  if (!isUnderLimit(limitName, 5, 15)) return "Too many tries. Please wait 15 minutes.";
+
+  if (await startSession(String(form.get("password") ?? ""))) {
+    resetLimit(limitName);
+    redirect("/post-newsletter");
+  }
   // Slows down anyone trying lots of passwords.
   await new Promise((resolve) => setTimeout(resolve, 1000));
   return "That password isn't right.";

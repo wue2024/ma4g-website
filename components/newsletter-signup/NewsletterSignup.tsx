@@ -14,6 +14,7 @@ const messages: Record<Status, string> = {
   "not-connected": "Sign-ups aren't open yet, so you haven't been added. Please check back soon.",
   "not-added":
     "We couldn't add that address. Please use the “Email us” link at the bottom of the page.",
+  "too-many": "There have been a lot of sign-ups, so you weren't added. Please try again in an hour.",
   failed: "Something went wrong and you weren't added. Please check your email address and try again.",
 };
 
@@ -47,6 +48,7 @@ export default function NewsletterSignup() {
         firstName: read("firstName"),
         lastName: read("lastName"),
         email: read("email"),
+        trap: read("leave-empty"),
       });
       setStatus(result);
       if (result === "subscribed") remember("always", subscribedKey, "yes");
@@ -74,6 +76,11 @@ export default function NewsletterSignup() {
           <div className={styles.field}>
             <label htmlFor={`${id}-email`}>Email</label>
             <input id={`${id}-email`} name="email" type="email" autoComplete="email" maxLength={254} required />
+          </div>
+          {/* Hidden from people, including screen readers. Bots fill in every box. */}
+          <div className={styles.trap} aria-hidden="true">
+            <label htmlFor={`${id}-trap`}>Leave this empty</label>
+            <input id={`${id}-trap`} name="leave-empty" tabIndex={-1} autoComplete="off" />
           </div>
           <button type="submit" disabled={status === "sending"}>
             {status === "sending" ? "Subscribing..." : "Subscribe"}

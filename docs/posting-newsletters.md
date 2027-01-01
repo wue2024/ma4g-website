@@ -28,7 +28,15 @@ Each `KIT_API_KEY` belongs to one Kit account, so anyone who signs up on your co
 * Host the site. Pictures and links in emails point to mathandai4girls.org, so they only work once the new site is there.
 * Change `app/post-newsletter/storage.ts` to save to GitHub. A hosted site can't change its own files, so on the live site the page can send updates but can't post newsletters or upload pictures yet.
 * Post one as a draft, and check it in Kit.
-* Protect the sign-up form and the login from bots.
+* Check that the host sets the `x-forwarded-for` header itself. The spam limits below use it to tell networks apart.
+
+## Spam protection
+
+* The sign-up form has a hidden box that only bots fill in. Those sign-ups are ignored.
+* One network, such as a school, can sign up 40 people an hour, and the whole site 300. To change this, edit `components/newsletter-signup/subscribe.ts`.
+* After 5 wrong passwords, a network has to wait 15 minutes to log in. To change this, edit `app/post-newsletter/actions.ts`.
+
+This stops simple bots, not every bot. If fake sign-ups still get through, add a check like Cloudflare Turnstile, or ask new subscribers to confirm by email.
 
 ## Fix or remove a newsletter
 

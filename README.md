@@ -84,7 +84,7 @@ The comment inside each page lists what it still needs.
 ## Still to do
 
 * Content and design for every page
-* Newsletter: posting from the live site, turning on emails, moving over current subscribers, protecting the forms from bots
+* Newsletter: posting from the live site, turning on emails, moving over current subscribers
 * LaTeX support for the challenge problems
 * Hosting and connecting mathandai4girls.org
 
