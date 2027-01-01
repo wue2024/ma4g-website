@@ -1,0 +1,13 @@
+.button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.5rem;
+  border: 0;
+  background: var(--color-royal-purple);
+  color: var(--color-cream-white);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--color-deep-purple);
+}

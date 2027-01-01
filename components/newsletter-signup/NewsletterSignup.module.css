@@ -1,9 +1,3 @@
-.signup {
-  margin-block: 2rem;
-  padding: clamp(1.25rem, 4vw, 2rem);
-  background: var(--color-soft-lilac);
-}
-
 .form {
   display: grid;
   gap: 1rem;
@@ -41,6 +35,10 @@
 .message {
   margin: 1rem 0 0;
   font-weight: 700;
+}
+
+.message:focus {
+  outline: none;
 }
 
 .message:empty {

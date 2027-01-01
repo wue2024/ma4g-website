@@ -65,6 +65,8 @@ The comment inside each page lists what it still needs.
 
 **Post a newsletter or competition update:** use the private page at `/post-newsletter`. To set it up, follow [docs/posting-newsletters.md](docs/posting-newsletters.md). Keep the wording exactly as the newsletter team wrote it.
 
+**Open the newsletter pop-up from a button:** put `<NewsletterButton />` on the page. The pop-up also opens on the Newsletter page, and after every 10 minutes on the site. To change the time, edit `minutesBetween` in `components/newsletter-signup/NewsletterPopup.tsx`.
+
 **Change the navbar links:** edit `data/navigation.ts`. Contest years are added to the menu automatically.
 
 **Style a page:** create `page.module.css` next to its `page.tsx`, add `import styles from "./page.module.css";`, and use `className={styles.example}`. These styles only affect that page.
@@ -82,7 +84,6 @@ The comment inside each page lists what it still needs.
 ## Still to do
 
 * Content and design for every page
-* Newsletter sign-up popup, and the sign-up form at the bottom of every page
 * Newsletter: posting from the live site, turning on emails, moving over current subscribers, protecting the forms from bots
 * LaTeX support for the challenge problems
 * Hosting and connecting mathandai4girls.org

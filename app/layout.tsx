@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Footer from "@/components/footer/Footer";
 import Navbar from "@/components/navbar/Navbar";
+import BottomSignup from "@/components/newsletter-signup/BottomSignup";
+import NewsletterPopup from "@/components/newsletter-signup/NewsletterPopup";
 import "@/styles/fonts.css";
 import "@/styles/variables.css";
 import "@/styles/base.css";
@@ -19,7 +21,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <Navbar />
         <main className="container">{children}</main>
+        <BottomSignup />
         <Footer />
+        <NewsletterPopup />
       </body>
     </html>
   );

@@ -18,7 +18,6 @@ function getOpening(text: string) {
 
 // Owner: Thanishkka
 // To add a newsletter, see "Post a newsletter" in the README.
-// TODO: sign-up popup, and the form at the bottom of every page
 export default async function NewsletterPage() {
   const posts = await Promise.all(
     newsletters.map(async (newsletter) => ({
@@ -30,7 +29,9 @@ export default async function NewsletterPage() {
   return (
     <>
       <h1>Newsletter</h1>
-      <NewsletterSignup />
+      <div className={styles.signup}>
+        <NewsletterSignup />
+      </div>
       <section className={styles.posts}>
         <h2>All newsletters</h2>
         {posts.map(({ slug, title, image, opening }) => (
